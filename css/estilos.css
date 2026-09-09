@@ -1,0 +1,107 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+
+/* Cabeçalho */
+header {
+    background-color: #6a4c93;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+
+/* Navegação */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+}
+
+
+/* Conteúdo principal */
+main {
+    padding: 20px;
+}
+
+
+/* Carrossel */
+.carousel {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+
+/* Cards dos produtos */
+.produto {
+    width: 300px;
+    border: 1px solid #bbb;
+    padding: 20px;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    background-color: white;
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.produto img {
+    width: 280px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+
+/* Formulário de cadastro e agendamento */
+form {
+    max-width: 600px;
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #bbb;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+form h3 {
+    color: #6a4c93;
+    margin-top: 25px;
+}
+
+form input[type="text"],
+form input[type="tel"],
+form input[type="email"],
+form input[type="number"],
+form input[type="datetime-local"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+form input[type="submit"] {
+    background-color: #6a4c93;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+
+/* Rodapé */
+footer {
+    background-color: #6a4c93;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+}

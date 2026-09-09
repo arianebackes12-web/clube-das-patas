@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <title>Produtos - Clube das Patas</title>
+    <link href="css/estilos.css" rel="stylesheet">
 </head>
 
-<body>
-
+<main>
     <header>
         <h1>Clube das Patas</h1>
 
@@ -17,49 +17,83 @@
             <a href="servicos.html">Serviços</a>
             <a href="contato.html">Contato</a>
             <a href="ajuda.html">Ajuda</a>
+            <a href="cadastro.html">Cadastro</a>
         </nav>
     </header>
 
     <h2>Produtos</h2>
-    <h3>Acessórios</h3>
 
-<h4>Brinquedo Mordedor</h4>
-<img src="imagens/brinquedo.webp" width="300">
-<p>Brinquedo para diversão e entretenimento do pet.</p>
-<p>Valor: R$ 24,90</p>
+    <!-- Categoria de acessórios -->
 
-<h4>Cama para Pet</h4>
-<img src="imagens/cama.webp" width="300">
-<p>Cama confortável para cães e gatos.</p>
-<p>Valor: R$ 89,90</p>
+    <section>
+        <h3>Acessórios</h3>
 
+        <article class="produto">
+            <h4>Brinquedo Mordedor</h4>
+            <img src="imagens/brinquedo.webp"
+                width="280"
+                alt="Brinquedos mordedores coloridos para cães">            <p>Brinquedo para diversão e entretenimento do pet.</p>
+            <p><strong>Valor: R$ 24,90</strong></p>
+        </article>
 
-<h3>Rações não perecíveis</h3>
+        <article class="produto">
+            <h4>Cama para Pet</h4>
+            <img src="imagens/cama.webp"
+                width="280"
+                alt="Cão deitado em uma cama para pets">            <p>Cama confortável para cães e gatos.</p>
+            <p><strong>Valor: R$ 89,90</strong></p>
+        </article>
+    </section>
 
-<h4>Ração para Cães</h4>
-<img src="imagens/racao-caes.webp" width="300">
-<p>Ração não perecível para cães adultos.</p>
-<p>Valor: R$ 59,90</p>
+    <!-- Categoria de rações não perecíveis -->
 
-<h4>Ração para Gatos</h4>
-<img src="imagens/racao-gatos.jfif" width="300">
-<p>Ração não perecível para gatos adultos.</p>
-<p>Valor: R$ 54,90</p>
+    <section>
+        <h3>Rações não perecíveis</h3>
 
+        <article class="produto">
+            <h4>Ração para Cães</h4>
+            <img src="imagens/racao-caes.webp"
+                width="280"
+                alt="Embalagem de ração não perecível para cães">            <p>Ração não perecível para cães adultos.</p>
+            <p><strong>Valor: R$ 59,90</strong></p>
+        </article>
 
-<h3>Higiene e Limpeza</h3>
+        <article class="produto">
+            <h4>Ração para Gatos</h4>
+            <img src="imagens/racao-gatos.jfif"
+                width="280"
+                alt="Embalagem de ração não perecível para gatos">            <p>Ração não perecível para gatos adultos.</p>
+            <p><strong>Valor: R$ 54,90</strong></p>
+        </article>
+    </section>
 
-<h4>Tapete Higiênico</h4>
-<img src="imagens/tapete.webp" width="300">
-<p>Tapete absorvente para higiene do pet.</p>
-<p>Valor: R$ 39,90</p>
+    <!-- Categoria de higiene e limpeza -->
 
-<h4>Shampoo para Pet</h4>
-<img src="imagens/shampoo.webp" width="300">
-<p>Shampoo para higiene e limpeza de cães e gatos.</p>
-<p>Valor: R$ 29,90</p>
+    <section>
+        <h3>Higiene e Limpeza</h3>
 
-<footer>
+        <article class="produto">
+            <h4>Tapete Higiênico</h4>
+            <img src="imagens/tapete.webp"
+                width="280"
+                alt="Tapete higiênico para pets">            <p>Tapete absorvente para higiene do pet.</p>
+            <p><strong>Valor: R$ 39,90</strong></p>
+        </article>
+
+        <article class="produto">
+            <h4>Shampoo para Pet</h4>
+            <img src="imagens/shampoo.webp"
+                width="280"
+                alt="Frasco de shampoo para higiene de pets">
+            <p>Shampoo para higiene e limpeza de cães e gatos.</p>
+            <p><strong>Valor: R$ 29,90</strong></p>
+        </article>
+    </section>
+
+</main>
+
+</footer>
+    <footer>
     <p>Desenvolvido por Ariane da Luz Backes</p>
     <p>Projeto da disciplina de Fundamentos de Sistemas Web - 2026</p>
 
@@ -70,8 +104,3 @@
         <a href="contato.html">Contato</a>
         <a href="ajuda.html">Ajuda</a>
     </nav>
-</footer>
-
-</body>
-
-</html>

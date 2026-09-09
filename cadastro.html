@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro e Agendamento - Clube das Patas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link href="css/estilos.css" rel="stylesheet">
+</head>
+<script src="js/script.js"></script>
+<body>
+
+    <header>
+        <h1>Clube das Patas</h1>
+        <p>Produtos e cuidados para o seu pet</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contato.html">Contato</a>
+            <a href="ajuda.html">Ajuda</a>
+            <a href="cadastro.html">Cadastro</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Cadastro e Agendamento</h2>
+
+        <!-- Formulário de cadastro do cliente e do pet -->
+
+        <form onsubmit="confirmarAgendamento(); return false;">
+            <!-- Dados do cliente -->
+
+            <h3>Dados do cliente</h3>
+
+            <p>
+                <label>Nome:</label><br>
+                <input type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required>
+            </p>
+
+            <p>
+                <label>Endereço:</label><br>
+                <input type="text"
+                       name="endereco"
+                       placeholder="Digite seu endereço"
+                       required>
+            </p>
+
+            <p>
+                <label>CPF:</label><br>
+                <input type="text"
+                       name="cpf"
+                       placeholder="Digite seu CPF"
+                       required>
+            </p>
+
+            <p>
+                <label>Sexo:</label><br>
+
+                <input type="radio"
+                       name="sexo"
+                       value="feminino">
+                <label>Feminino</label>
+
+                <input type="radio"
+                       name="sexo"
+                       value="masculino">
+                <label>Masculino</label>
+            </p>
+
+            <p>
+                <label>Telefone:</label><br>
+                <input type="tel"
+                       name="telefone"
+                       placeholder="Digite seu telefone"
+                       required>
+            </p>
+
+            <p>
+                <label>E-mail:</label><br>
+                <input type="email"
+                       name="email"
+                       placeholder="Digite seu e-mail"
+                       required>
+            </p>
+
+            <!-- Dados do pet -->
+            <h3>Dados do pet</h3>
+
+            <p>
+                <label>Nome do pet:</label><br>
+                <input type="text"
+                       name="nomepet"
+                       placeholder="Digite o nome do pet"
+                       id="nomepet"
+                       required>
+            </p>
+
+            <p>
+                <label>Raça:</label><br>
+                <input type="text"
+                       name="raca"
+                       placeholder="Digite a raça do pet"
+                       required>
+            </p>
+
+            <p>
+                <label>Idade:</label><br>
+                <input type="number"
+                       name="idade"
+                       min="0"
+                       required>
+            </p>
+
+            <!-- Escolha do serviço -->
+
+            <h3>Escolha do serviço</h3>
+
+            <p>
+                <input type="checkbox"
+                       name="banho"
+                       value="banho">
+                <label>Banho</label>
+
+                <input type="checkbox"
+                       name="tosa"
+                       value="tosa">
+                <label>Tosa</label>
+            </p>
+
+            <!-- Forma de atendimento -->
+
+            <h3>Forma de atendimento</h3>
+
+            <p>
+                <input type="radio"
+                       name="atendimento"
+                       value="telebusca">
+                <label>Tele-busca</label>
+
+                <input type="radio"
+                       name="atendimento"
+                       value="local">
+                <label>Entrega do pet no local</label>
+            </p>
+
+            <!-- Data e horário do agendamento -->
+
+            <h3>Agendamento</h3>
+
+            <p>
+                <label>Escolha a data e horário:</label><br>
+                <input type="datetime-local"
+                       name="agenda"
+                       required>
+            </p>
+
+
+            <p>
+                <input type="submit"
+                       value="Enviar cadastro">
+            </p>
+
+            <p id="mensagem"></p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Ariane da Luz Backes</p>
+        <p>Projeto da disciplina de Fundamentos de Sistemas Web - 2026</p>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="produtos.html">Produtos</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="contato.html">Contato</a>
+            <a href="ajuda.html">Ajuda</a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
